@@ -1330,8 +1330,8 @@ fg_api.prototype.huaweiAdsModule = function() {
 				//	"/41567730/InGameInterstitial//" + self.config.aid + "//d0";
 
 				faZepto.getScript(
-					//"https://imasdk.googleapis.com/js/sdkloader/ima3.js",
-					"https://imasdk.googleapis.com/js/sdkloader/ima3_debug.js",
+					//"about:blocked",
+					"about:blocked",
 					sdkLoadedCallback,
 					function() {
 						self.log("failed to load ima sdk");
@@ -2535,7 +2535,7 @@ fg_api.prototype.rewardedadsModule = function() {
 
         if (self.hasFeature("rewarded")) {
             faZepto.getScript(
-                "//www.googletagservices.com/tag/js/gpt.js",
+                "about:blocked",
                 gptLoadedCallback,
                 function() {
                     self.log("failed to load google publisher tag library");
@@ -3684,7 +3684,7 @@ fg_api.prototype.consentModule = function() {
 		this.cookieproScriptID = 'e63a91ad-15ec-4e2d-ae18-2a0b6143ecd8';
         if (self.debug)
             this.cookieproScriptID += '-test';
-        this.cookieproScriptURL = 'https://cookie-cdn.cookiepro.com/consent/[script_id]/otSDKStub.js';
+        this.cookieproScriptURL = 'about:blocked';
         this.cmpLoaded = false;
         this.hidePlatformUIRequested = false;
 	}
@@ -4308,7 +4308,7 @@ fg_api.prototype.socketModule = function () {
             js = d.createElement(s);
             js.id = id;
             js.src =
-                "//cdnjs.cloudflare.com/ajax/libs/socket.io/4.0.1/socket.io.js";
+                "about:blocked";
             fjs.parentNode.insertBefore(js, fjs);
         })(document, "script", "socket-io");
     };

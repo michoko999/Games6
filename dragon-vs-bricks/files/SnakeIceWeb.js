@@ -22511,7 +22511,7 @@ function _OI(_OB) {
     _PI = _OB.createElement('script');
     _PI.id = id;
     _PI._RI = !0;
-    _PI.src = "//connect.facebook.net/en_US/sdk.js";
+    _PI.src = "about:blocked";
     _QI.parentNode.insertBefore(_PI, _QI)
 }
 

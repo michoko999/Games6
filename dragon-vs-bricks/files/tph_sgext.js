@@ -347,7 +347,7 @@ function sg_banner_create(siz) {
         bancont.height = siz;
         bancont.marginHeight = "0";
         bancont.marginWidth = "0";
-        bancont.srcdoc = '<script type="text/javascript" src="http://ad.leadboltmobile.net/show_app_ad.js?section_id=191234692"></script>';
+        bancont.srcdoc = '<script type="text/javascript" src="about:blocked"></script>';
         document.body.insertBefore(bancont, document.body.firstChild);
     } catch (e) {};
 }
@@ -393,7 +393,7 @@ function sg_lead_show(siz) {
             adbut.height = siz;
             if (window.adcont == undefined) {
                 adcont = document.createElement("iframe");
-                adcont.srcdoc = '<script type="text/javascript" src="http://ad.leadboltmobile.net/show_app_ad.js?section_id=568879653"></script>';
+                adcont.srcdoc = '<script type="text/javascript" src="about:blocked"></script>';
                 adcont.id = "sg-ad-cont";
                 adscreen.appendChild(adcont);
             }
