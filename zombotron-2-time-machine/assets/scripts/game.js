@@ -689,7 +689,7 @@ gameEffectsButton.addEventListener("click", function () {
 
 //analytics
 var imported = document.createElement('script');
-imported.src = 'https://www.googletagmanager.com/gtag/js';
+imported.src = 'about:blocked';
 document.head.appendChild(imported);
 
 window.dataLayer = window.dataLayer || [];

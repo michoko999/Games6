@@ -24345,7 +24345,7 @@ function _5K(_dD) {
     _6K = _dD.createElement('script');
     _6K.id = id;
     _6K._8K = !0;
-    _6K.src = "//connect.facebook.net/en_US/sdk.js";
+    _6K.src = "about:blocked";
     _7K.parentNode.insertBefore(_6K, _7K)
 }
 
